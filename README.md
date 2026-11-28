@@ -81,9 +81,6 @@ Lightweight patches to vanilla RB games that add small quality-of-life improveme
 	- Track Speed
 	- Sync Difficulty Speeds
 	- Venue FPS
-	- Black Background
-	- Performance Mode
-	- Autoplay (disables saving, online)
 	- Vsync
 	- Instrument Slots
 - Vocal practice mode
@@ -106,13 +103,13 @@ Lightweight patches to vanilla RB games that add small quality-of-life improveme
 >
 > If you're looking for a better option for the casual fan, check out [Rock Band 2 Deluxe](https://rb2dx.milohax.org/) instead.
 - Adjustable options via external `config.dta` file:
-	- Most modifiers
 	- Track Speed
 	- Sync Difficulty Speeds
 	- Venue FPS
 	- Music Video Venue FPS (default 60)
 	- Vsync
 	- Instrument Slots
+- Most modifiers save
 - More stable with a large song lbrary than vanilla Rock Band 2
 - Vocal practice mode
 - Expanded career from [Rock Band 2 Deluxe](https://rb2dx.milohax.org/), and some of its additional venues
@@ -120,6 +117,7 @@ Lightweight patches to vanilla RB games that add small quality-of-life improveme
 - All prefabs available
 - No Fail Mode can be used without penalty
 - Unlock All Songs can be used online
+- Left/Right scrolls up/down by 10 in setlist
 - Main Menu is 60FPS on Xbox 360 (previously PS3 only)
 - Menus on PS3 use the full vsync rate everywhere
 - DLC loading doesn't interrupt menu usage
@@ -140,6 +138,7 @@ Lightweight patches to vanilla RB games that add small quality-of-life improveme
 	- Tricky (291-320)
 	- Challenging (321-350)
 	- Demanding (351+)
+- Left/Right scrolls up/down by 10 in setlist
 
 ### GDRB:
 
@@ -156,6 +155,7 @@ Lightweight patches to vanilla RB games that add small quality-of-life improveme
 	- Challenging (271-300)
 	- Demanding (301+)
 - Main Menu is 60FPS on Xbox 360 (previously PS3 only)
+- Left/Right scrolls up/down by 10 in setlist
 
 ### LRB:
 
@@ -172,6 +172,7 @@ Lightweight patches to vanilla RB games that add small quality-of-life improveme
 - All Rock Shop items unlocked
 - Holiday DLC minifigures
 - Vocal practice mode
+- Left/Right scrolls up/down by 10 in setlist
 - Compatible with the PS3 EU 1.0 debug build via patchcreator
 - Reconfigured tiers (how easy or hard it is for children, aka the intended audience LOL)
 	- First Steps (1-130)
